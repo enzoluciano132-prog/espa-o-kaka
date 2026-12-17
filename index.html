@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<!-- saved from url=(0083)file:///C:/Users/enzol/Downloads/Espa%C3%A7obykaka%20_%20Moda%20Feminina%20(9).html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Espaçobykaka | Moda Feminina</title>
+<style>
+:root{--bg:#050505;--fg:#fff;--card:#111;--btn:#fff;--btn2:#cfcfcf;--muted:#9a9a9a;--line:#2a2a2a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg);min-height:100vh}
+body::before{content:"";position:fixed;inset:-30%;background:conic-gradient(from 0deg,#000,#888,#fff,#222,#aaa,#000);filter:blur(90px);opacity:.3;animation:spinLed 14s linear infinite;z-index:-1}
+body::after{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 4px);pointer-events:none;z-index:-1;animation:scan 6s linear infinite}
+@keyframes spinLed{to{transform:rotate(360deg)}}
+@keyframes scan{to{background-position:0 100px}}
+.marquee{overflow:hidden;background:var(--btn);color:#000;padding:10px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 18s linear infinite;font-weight:600;letter-spacing:.5px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.float{position:absolute;font-size:44px;animation:bob 6s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.15))}
+@keyframes bob{50%{transform:translateY(-22px) rotate(8deg)}}
+.pframe{position:absolute;width:120px;height:150px;border:2px dashed #d8c3cb;border-radius:16px;background:#fff center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:#b9a3ab;font-size:12px;animation:bob 6s ease-in-out infinite;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+@media(max-width:700px){.pframe:not(.inl){display:none}}
+.pframe.inl{position:static;display:inline-flex;width:110px;height:140px;margin:0 6px;vertical-align:middle;animation:none}
+.banner{position:relative;max-width:1000px;margin:34px auto 0;border-radius:24px;overflow:hidden;border:1px solid #2a2a2a;box-shadow:0 20px 60px rgba(255,255,255,.08);animation:fadeUp 1.2s ease}
+.banner img{width:100%;display:block;transition:transform 1.2s ease;animation:floaty 7s ease-in-out infinite}
+.banner:hover img{transform:scale(1.04)}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.35),transparent 70%);transform:translateX(-100%);animation:sweep 5s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{60%,100%{transform:translateX(100%)}}
+@keyframes floaty{50%{transform:translateY(-8px)}}
+.heroWrap{position:relative;overflow:hidden}
+.neon{animation:neon 2.4s ease-in-out infinite}
+@keyframes neon{50%{text-shadow:0 0 14px var(--btn),0 0 28px var(--btn)}}
+.card{position:relative}
+.card::after{content:"";position:absolute;inset:0;border-radius:18px;padding:2px;background:conic-gradient(#000,#fff,#666,#000);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.4s}
+.card:hover::after{opacity:1;animation:spinLed 3s linear infinite}
+.btn{position:relative;overflow:hidden}
+.btn::before{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 3.5s infinite}
+@keyframes shine{to{left:130%}}
+.hero h1,h2{background:linear-gradient(90deg,#fff,#777,#fff,#777,#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s linear infinite}
+@keyframes shimmer{to{background-position:300% 0}}
+.logo{animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{text-shadow:0 0 12px #fff}}
+.reveal:nth-child(2){transition-delay:.1s}.reveal:nth-child(3){transition-delay:.2s}.reveal:nth-child(4){transition-delay:.3s}
+.card:hover .body h3{color:#fff;letter-spacing:.5px;transition:.3s}
+.brand b{transition:letter-spacing .4s}.brand:hover b{letter-spacing:2px}
+.brand{position:relative;overflow:hidden}
+.brand:hover{box-shadow:0 0 24px var(--btn)}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}
+header{position:sticky;top:0;background:rgba(0,0,0,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:50}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:12px;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;font-size:22px;font-style:italic;color:var(--btn2);cursor:pointer}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button,.ghost{background:none;border:0;padding:8px 10px;border-radius:999px;cursor:pointer;color:var(--fg);font-size:14px;transition:.25s}
+nav button:hover,nav button.on{background:var(--btn);color:#000;transform:translateY(-2px)}
+.btn{background:var(--btn);color:#000;border:0;padding:10px 18px;border-radius:999px;cursor:pointer;font-size:15px;transition:.25s;text-decoration:none;display:inline-block}
+.btn:hover{background:var(--btn2);transform:translateY(-2px);box-shadow:0 8px 18px rgba(122,44,74,.25)}
+.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--btn)}
+main{padding:0 0 60px;min-height:70vh}
+.page{display:none;animation:fadeUp .5s ease}
+.page.on{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(24px);transition:.8s ease}
+.reveal.in{opacity:1;transform:none}
+.hero{padding:70px 20px;text-align:center}
+.hero h1{font-family:Georgia,serif;font-size:clamp(34px,6vw,62px);color:var(--btn2);line-height:1.1;animation:fadeUp 1s ease}
+.hero p{max-width:620px;margin:16px auto 26px;color:var(--muted);font-size:17px}
+.thumbs{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding:0 20px 30px}
+.thumbs img{width:150px;height:190px;object-fit:cover;border-radius:16px;transition:transform .6s;box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.thumbs img:hover{transform:scale(1.08) rotate(-1deg)}
+section{padding:40px 20px;max-width:1100px;margin:0 auto}
+h2{font-family:Georgia,serif;font-size:30px;margin-bottom:14px;color:var(--btn2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.06);transition:.35s;cursor:pointer}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.card .img{height:230px;background:linear-gradient(135deg,#222,#444);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card .img img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.card:hover .img img{transform:scale(1.1)}
+.card .body{padding:14px}
+.card h3{font-size:16px}
+.price{color:var(--btn);font-weight:700;margin-top:4px}
+.tag{font-size:12px;color:var(--muted)}
+.brands{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.brand{padding:28px;border-radius:18px;background:var(--card);text-align:center;border:1px solid var(--line);transition:.35s;cursor:pointer}
+.brand:hover{transform:translateY(-6px) scale(1.02);border-color:var(--btn)}
+.brand b{font-family:Georgia,serif;font-size:22px;color:var(--btn2)}
+.notice{background:var(--card);border-left:4px solid var(--btn);padding:16px 18px;border-radius:12px;margin-bottom:12px;animation:fadeUp .6s ease}
+.notice small{color:var(--muted)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 20px}
+input,select,textarea{padding:11px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#0d0d0d;color:#fff;width:100%}
+.filters input{flex:1;min-width:200px}
+.filters select{width:auto}
+.wa{display:block;background:#25d366;color:#fff;text-align:center;padding:12px;border-radius:12px;text-decoration:none;margin-top:10px;font-weight:600;transition:.25s}
+.wa:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal.on{display:flex}
+.box{background:#111;color:#fff;border-radius:20px;padding:24px;max-width:460px;width:100%;max-height:90vh;overflow:auto;animation:fadeUp .4s ease}
+.msg{color:#b00020;font-size:14px;margin:8px 0;min-height:18px}
+.sizes span{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:3px 9px;margin:2px;font-size:13px}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--line);margin-top:30px;font-size:14px}
+.adslot{margin:30px auto;max-width:900px;min-height:90px;border:1px dashed #d8c3cb;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#b9a3ab;font-size:13px}
+.admin{display:grid;grid-template-columns:200px 1fr;gap:16px;max-width:1100px;margin:20px auto;padding:0 16px}
+.side{background:#fff;border-radius:16px;padding:12px;height:fit-content;border:1px solid var(--line)}
+.side button{display:block;width:100%;text-align:left;background:none;border:0;padding:10px;border-radius:10px;cursor:pointer;font:inherit}
+.side button.on,.side button:hover{background:var(--btn);color:#fff}
+.panel{background:#fff;border-radius:16px;padding:20px;border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+.stat{background:var(--bg);border-radius:14px;padding:16px;text-align:center}
+.stat b{font-size:26px;color:var(--btn2);display:block}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.menuimgs{display:flex;gap:8px;overflow-x:auto;padding:8px 20px;background:#0b0b0b;border-bottom:1px solid var(--line)}
+.menuimgs img{height:56px;width:56px;object-fit:cover;border-radius:10px;transition:.3s}
+.menuimgs img:hover{transform:scale(1.15)}
+.loader{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:200;transition:opacity .6s}
+.loader::after{content:"";width:44px;height:44px;border:4px solid var(--line);border-top-color:var(--btn);border-radius:50%;animation:spin 0.9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:700px){.admin{grid-template-columns:1fr}.hero{padding:40px 16px}}
+#p-panel{background:#0a0a0a;color:#fff;position:relative;overflow:hidden;min-height:90vh}
+#p-panel::before{content:"";position:absolute;inset:-40%;background:conic-gradient(#222,#fff,#333,#888,#222);filter:blur(90px);opacity:.18;animation:spinLed 18s linear infinite;pointer-events:none}
+.panel,.side{background:#141414;color:#fff;border-color:#333;position:relative}
+.stat{background:#1e1e1e;color:#fff}.stat b{color:#fff}
+td,th{border-color:#333;color:#fff}
+.admin input,.admin select,.admin textarea{background:#fff;color:#000}
+.side button{color:#fff}
+.side button.on,.side button:hover{background:#fff;color:#000}
+.admin .btn{background:#fff;color:#000}
+.admin .btn:hover{background:#ccc;color:#000}
+.admin .btn.alt{background:#141414;color:#fff;border-color:#fff}
+.admin h2,.admin h3,.admin .tag{color:#fff}
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="bar">
+    <div class="logo" onclick="go('home')">Espaço By Kaká</div>
+    <nav>
+      <button data-p="home" onclick="go('home')">Início</button>
+      <button data-p="brands" onclick="go('brands')">Marcas</button>
+      <button data-p="catalog" onclick="go('catalog')">Roupas</button>
+      <button data-p="news" onclick="go('news')">Novidades</button>
+      <button data-p="notices" onclick="go('notices')">Avisos</button>
+      <button data-p="about" onclick="go('about')">Sobre a loja</button>
+      <button data-p="search" onclick="go('search')">Buscar</button>
+      <button id="navPanel" style="display:none" onclick="go('panel')">Painel</button>
+    </nav>
+    <div id="authBox" class="row" style="margin:0">
+      <button class="btn alt" onclick="openAuth('login')">Entrar</button>
+      <button class="btn" onclick="openAuth('register')">Registrar</button>
+    </div>
+  </div>
+  <div class="menuimgs" id="menuImgs"></div>
+</header>
+
+<main>
+  <!-- INÍCIO -->
+  <div class="page on" id="p-home">
+    <div class="marquee"><div>• NOVIDADES CHEGARAM • BIAMAR • DIVINA ROSA • MUITO+JEANS • KATIFA • JOSSANCLÊ • FLORENZA ÓCULOS • ATENDIMENTO COM AMOR • NOVIDADES CHEGARAM • BIAMAR • DIVINA ROSA • MUITO+JEANS • KATIFA • JOSSANCLÊ • FLORENZA ÓCULOS • ATENDIMENTO COM AMOR •</div></div>
+    <div class="heroWrap">
+    
+    
+    
+    
+    
+    <div class="hero">
+      <h1>Melhor atendimento e com amor</h1>
+      <p>Espaço By Kaká, loja de roupas femininas multimarcas. Biamar, Divina Rosa, Muito+jeans e outras marcas, com peças escolhidas para você.</p>
+      <button class="btn" onclick="go('catalog')">Explorar catálogo</button>
+      <button class="btn alt" onclick="go('brands')" style="margin-left:8px">Ver marcas</button>
+      <div class="banner"><img src="file:///C:/_blob/ab13d3b6dfa20f8f43fe5da8d1f9180d" alt="Vitrine Espaço By Kaká"></div>
+    </div>
+    </div>
+    <section class="reveal in"><h2>Novidades</h2><div class="grid" id="homeNew"><p class="tag">Em breve novidades. Cadastre produtos no painel.</p></div></section>
+    <section class="reveal"><h2>Marcas</h2><div class="brands" id="homeBrands"><div class="brand reveal" onclick="showBrand('Biamar')"><b>Biamar</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Divina Rosa')"><b>Divina Rosa</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Muito+jeans')"><b>Muito+jeans</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Katifa')"><b>Katifa</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Jossanclê')"><b>Jossanclê</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('For Use Jeans')"><b>For Use Jeans</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Tedy Marynus')"><b>Tedy Marynus</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Pedra do Sol')"><b>Pedra do Sol</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Cardium')"><b>Cardium</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Headless Jeans')"><b>Headless Jeans</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Altoplano')"><b>Altoplano</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Mariscal')"><b>Mariscal</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Charme e Elegância')"><b>Charme e Elegância</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Florenza Óculos')"><b>Florenza Óculos</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Ana Tavares Acessórios')"><b>Ana Tavares Acessórios</b><p class="tag">Ver peças</p></div><div class="brand reveal" onclick="showBrand('Onda Casual')"><b>Onda Casual</b><p class="tag">Ver peças</p></div></div></section>
+    <div class="adslot reveal">Espaço para anúncio Google AdSense (cole o código em Painel &gt; Configurações)</div>
+    <section class="reveal"><h2>Avisos recentes</h2><div id="homeNotices"><div class="notice reveal"><b>Novidades chegaram!</b> <small>· Novidades · 16/12/2026</small><p style="margin-top:6px">Confira as peças novas das marcas da loja.</p></div></div></section>
+  </div>
+
+  <!-- MARCAS -->
+  <div class="page" id="p-brands">
+    <section><h2>Marcas</h2>
+      <div class="brands" id="brandList"><div class="brand" onclick="showBrand('Biamar')"><b>Biamar</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Divina Rosa')"><b>Divina Rosa</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Muito+jeans')"><b>Muito+jeans</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Katifa')"><b>Katifa</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Jossanclê')"><b>Jossanclê</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('For Use Jeans')"><b>For Use Jeans</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Tedy Marynus')"><b>Tedy Marynus</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Pedra do Sol')"><b>Pedra do Sol</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Cardium')"><b>Cardium</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Headless Jeans')"><b>Headless Jeans</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Altoplano')"><b>Altoplano</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Mariscal')"><b>Mariscal</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Charme e Elegância')"><b>Charme e Elegância</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Florenza Óculos')"><b>Florenza Óculos</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Ana Tavares Acessórios')"><b>Ana Tavares Acessórios</b><p class="tag">Ver peças</p></div><div class="brand" onclick="showBrand('Onda Casual')"><b>Onda Casual</b><p class="tag">Ver peças</p></div></div>
+      <div id="brandDetail" style="margin-top:30px"></div>
+    </section>
+  </div>
+
+  <!-- ROUPAS -->
+  <div class="page" id="p-catalog">
+    <section>
+      <h2>Roupas por categoria</h2>
+      <div class="filters">
+        <select id="catCat" onchange="renderCatalog()"><option value="">Todas as categorias</option><option>Blusas</option><option>Calças</option><option>Vestidos</option><option>Shorts</option><option>Saias</option><option>Jaquetas</option><option>Conjuntos</option><option>Acessórios</option></select>
+        <select id="catBrand" onchange="renderCatalog()"><option value="">Todas as marcas</option><option>Biamar</option><option>Divina Rosa</option><option>Muito+jeans</option><option>Katifa</option><option>Jossanclê</option><option>For Use Jeans</option><option>Tedy Marynus</option><option>Pedra do Sol</option><option>Cardium</option><option>Headless Jeans</option><option>Altoplano</option><option>Mariscal</option><option>Charme e Elegância</option><option>Florenza Óculos</option><option>Ana Tavares Acessórios</option><option>Onda Casual</option></select>
+      </div>
+      <div class="grid" id="catalogGrid"><p class="tag">Nenhum produto nesta seleção ainda.</p></div>
+      <div class="adslot">Espaço para anúncio entre seções</div>
+    </section>
+  </div>
+
+  <!-- NOVIDADES -->
+  <div class="page" id="p-news">
+    <section><h2>Novidades</h2><div class="grid" id="newsGrid"><p class="tag">Nenhum produto cadastrado ainda.</p></div></section>
+  </div>
+
+  <!-- AVISOS -->
+  <div class="page" id="p-notices">
+    <section><h2>Avisos</h2><div id="noticeList"><div class="notice reveal in"><b>Novidades chegaram!</b> <small>· Novidades · 16/12/2026</small><p style="margin-top:6px">Confira as peças novas das marcas da loja.</p></div></div></section>
+  </div>
+
+  <!-- SOBRE -->
+  <div class="page" id="p-about">
+    <section>
+      <h2>Sobre a loja</h2>
+      <div class="notice"><b>Nossa história</b><div style="margin-top:8px;line-height:1.7"><p><b>Espaço By Kaká — Muito mais que uma loja, um espaço para você se sentir incrível!</b></p><p>A Espaço By Kaká nasceu de um sonho: levar moda, beleza e autoestima para mulheres que amam se sentir bonitas e confiantes.</p><p>Há anos, comecei essa história com muito amor, dedicação e carinho por cada cliente. Ao longo dessa caminhada, construímos muito mais do que uma loja: criamos um espaço acolhedor, onde cada mulher é recebida com atenção especial e encontra peças que combinam com seu estilo e sua personalidade.</p><p>Somos uma loja de moda feminina multimarcas, sempre em busca de novidades, tendências e peças escolhidas com cuidado para valorizar a beleza de cada mulher.</p><p>Nossa maior alegria é fazer parte dos seus momentos especiais e também do seu dia a dia, ajudando você a expressar quem é através da moda.</p><p>Cada cliente faz parte da nossa história. Cada visita, cada conversa e cada escolha tornam essa caminhada ainda mais especial.</p><p><b>Espaço By Kaká: moda com carinho, atendimento exclusivo e amor em cada detalhe.</b></p><p>Obrigada por fazer parte da nossa história!</p></div></div>
+      <div class="notice"><b>Atendimento</b><p style="margin-top:8px">Atendemos pelo WhatsApp com a dedicação de sempre. Escolha uma peça e fale com a gente.</p></div>
+      <div class="notice"><b>Contato</b><p id="contactInfo" style="margin-top:8px">WhatsApp: 5548984392613 · Endereço a cadastrar · https://www.instagram.com/espacobykaka/</p></div>
+    </section>
+  </div>
+
+  <!-- BUSCAR -->
+  <div class="page" id="p-search">
+    <section>
+      <h2>Buscar</h2>
+      <div class="filters">
+        <input id="q" placeholder="Ex: vestido vermelho, calça jeans, blusa, nome da marca" oninput="runSearch()">
+        <select id="fBrand" onchange="runSearch()"><option value="">Todas as marcas</option><option>Biamar</option><option>Divina Rosa</option><option>Muito+jeans</option><option>Katifa</option><option>Jossanclê</option><option>For Use Jeans</option><option>Tedy Marynus</option><option>Pedra do Sol</option><option>Cardium</option><option>Headless Jeans</option><option>Altoplano</option><option>Mariscal</option><option>Charme e Elegância</option><option>Florenza Óculos</option><option>Ana Tavares Acessórios</option><option>Onda Casual</option></select>
+        <select id="fCat" onchange="runSearch()"><option value="">Todas as categorias</option><option>Blusas</option><option>Calças</option><option>Vestidos</option><option>Shorts</option><option>Saias</option><option>Jaquetas</option><option>Conjuntos</option><option>Acessórios</option></select>
+        <select id="fSize" onchange="runSearch()">
+          <option value="">Tamanho</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>36</option><option>38</option><option>40</option><option>42</option>
+        </select>
+      </div>
+      <div class="grid" id="searchGrid"><p class="tag">Nenhum resultado. Tente outro termo.</p></div>
+    </section>
+  </div>
+
+  <!-- PAINEL -->
+  <div class="page" id="p-panel"><div style="background:#fff;color:#000;padding:14px 20px;font-weight:700;letter-spacing:1px">PAINEL ESPAÇO BY KAKÁ</div>
+    <div class="admin">
+      <div class="side">
+        <button class="on" onclick="adminTab('dash',this)">Dashboard</button>
+        <button onclick="adminTab('prod',this)">Produtos</button>
+        <button onclick="adminTab('admins',this)">Administradores</button>
+        <button onclick="adminTab('accounts',this)">Contas</button>
+        <button onclick="adminTab('brands',this)">Marcas e categorias</button>
+        <button onclick="adminTab('notices',this)">Avisos</button>
+        <button onclick="adminTab('menu',this)">Fotos do menu</button>
+        <button onclick="adminTab('settings',this)">Sobre a loja</button>
+      </div>
+      <div class="panel" id="adminBody"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© Espaçobykaka. Espaço by Kaka · <span id="footWa">WhatsApp 48984392613</span></p>
+</footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="box" id="modalBox"></div>
+</div>
+
+<script>
+// ===== ESTADO (demonstração em memória; ligue ao Supabase depois) =====
+const ADMIN_MAIN = "kakazinhabiz@hotmail.com";
+const S = {
+  user: null,
+  accounts: [],
+  admins: [ADMIN_MAIN],
+  brands: ["Biamar","Divina Rosa","Muito+jeans","Katifa","Jossanclê","For Use Jeans","Tedy Marynus","Pedra do Sol","Cardium","Headless Jeans","Altoplano","Mariscal","Charme e Elegância","Florenza Óculos","Ana Tavares Acessórios","Onda Casual"],
+  cats: ["Blusas","Calças","Vestidos","Shorts","Saias","Jaquetas","Conjuntos","Acessórios"],
+  products: [],
+  notices: [{title:"Novidades chegaram!",desc:"Confira as peças novas das marcas da loja.",cat:"Novidades",date:"16/12/2026",img:""}],
+  menuImgs: [],
+  homePhotos: [],
+  music:"",
+  settings: {wa:"5548984392613",store:"Espaço by Kaka",insta:"https://www.instagram.com/espacobykaka/",addr:"",theme:"#b5476e",ads:""}
+};
+
+// ===== NAVEGAÇÃO =====
+function go(p){
+  document.querySelectorAll('.page').forEach(e=>e.classList.remove('on'));
+  document.getElementById('p-'+p).classList.add('on');
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(p==='panel'&&!isAdmin()){go('home');return}
+  if(p==='panel')adminTab('dash');
+  setTimeout(reveal,50);
+}
+function reveal(){document.querySelectorAll('.reveal').forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight-60)e.classList.add('in')})}
+addEventListener('scroll',reveal);
+
+// ===== CARDS =====
+function card(p){
+  const img=p.img?`<img src="${p.img}" alt="${p.name}">`:'<span class="tag">Foto do produto</span>';
+  return `<div class="card reveal" onclick="openProduct(${p.id})"><div class="img">${img}</div><div class="body"><h3>${p.name}</h3><div class="tag">${p.brand} · ${p.cat}</div><div class="price">${p.price||''}</div></div></div>`;
+}
+function openProduct(id){
+  const p=S.products.find(x=>x.id===id);if(!p)return;
+  const img=p.img?`<img src="${p.img}" style="width:100%;border-radius:14px">`:'';
+  const sz=(p.sizes||'').split(',').filter(Boolean).map(s=>`<span>${s.trim()}</span>`).join('');
+  const msg=encodeURIComponent((p.msg||`Olá! Vi o produto ${p.name} no site Espaçobykaka e gostaria de saber mais informações.`));
+  const num=(p.wa||S.settings.wa).replace(/\D/g,'');
+  openModal(`${img}<h2 style="margin-top:12px">${p.name}</h2><p class="tag">${p.brand} · ${p.cat}</p><p class="price">${p.price||''}</p><p style="margin:10px 0">${p.desc||''}</p><div class="sizes">${sz}</div><a class="wa" target="_blank" href="https://wa.me/${num}?text=${msg}">TENHO INTERESSE</a><button class="btn alt" style="margin-top:10px;width:100%" onclick="closeModal()">Fechar</button>`);
+}
+
+// ===== RENDERIZAÇÃO PÚBLICA =====
+function renderAll(){
+  const nums=S.settings;
+  document.getElementById('footWa').textContent='WhatsApp '+nums.wa.replace(/^55/,'');
+  document.getElementById('contactInfo').textContent=`WhatsApp: ${nums.wa} · ${nums.addr||'Endereço a cadastrar'} · ${nums.insta}`;
+  
+  document.getElementById('homeBrands').innerHTML=S.brands.map(b=>`<div class="brand reveal" onclick="showBrand('${b}')"><b>${b}</b><p class="tag">Ver peças</p></div>`).join('');
+  document.getElementById('brandList').innerHTML=S.brands.map(b=>`<div class="brand" onclick="showBrand('${b}')"><b>${b}</b><p class="tag">Ver peças</p></div>`).join('');
+  const news=S.products.slice(-6).reverse();
+  document.getElementById('homeNew').innerHTML=news.length?news.map(card).join(''):'<p class="tag">Em breve novidades. Cadastre produtos no painel.</p>';
+  document.getElementById('newsGrid').innerHTML=news.length?news.map(card).join(''):'<p class="tag">Nenhum produto cadastrado ainda.</p>';
+  const nHTML=S.notices.length?S.notices.map(n=>`<div class="notice reveal"><b>${n.title}</b> <small>· ${n.cat} · ${n.date}</small><p style="margin-top:6px">${n.desc}</p></div>`).join(''):'<p class="tag">Sem avisos no momento.</p>';
+  document.getElementById('homeNotices').innerHTML=nHTML.split('</div>').slice(0,3).join('</div>')+(S.notices.length>3?'':'');
+  document.getElementById('noticeList').innerHTML=nHTML;
+  document.getElementById('menuImgs').innerHTML=S.menuImgs.map(s=>`<img src="${s}">`).join('');
+  document.querySelectorAll('.pframe').forEach(e=>{const u=S.homePhotos[+e.dataset.i];e.style.backgroundImage=u?`url(${u})`:'';e.textContent=u?'':'Espaço para foto da loja'});
+  fillSelects();
+  renderCatalog();runSearch();
+  reveal();
+}
+function fillSelects(){
+  const bopts='<option value="">Todas as marcas</option>'+S.brands.map(b=>`<option>${b}</option>`).join('');
+  const copts='<option value="">Todas as categorias</option>'+S.cats.map(c=>`<option>${c}</option>`).join('');
+  ['catBrand','fBrand'].forEach(id=>{const e=document.getElementById(id);const v=e.value;e.innerHTML=bopts;e.value=v});
+  ['catCat','fCat'].forEach(id=>{const e=document.getElementById(id);const v=e.value;e.innerHTML=copts;e.value=v});
+}
+function renderCatalog(){
+  const c=document.getElementById('catCat').value,b=document.getElementById('catBrand').value;
+  const list=S.products.filter(p=>(!c||p.cat===c)&&(!b||p.brand===b));
+  document.getElementById('catalogGrid').innerHTML=list.length?list.map(card).join(''):'<p class="tag">Nenhum produto nesta seleção ainda.</p>';
+  reveal();
+}
+function showBrand(b){
+  go('brands');
+  const list=S.products.filter(p=>p.brand===b);
+  document.getElementById('brandDetail').innerHTML=`<h2>${b}</h2><div class="grid" style="margin-top:14px">${list.length?list.map(card).join(''):'<p class="tag">Produtos desta marca aparecerão aqui após o cadastro no painel.</p>'}</div>`;
+  reveal();
+}
+function runSearch(){
+  const q=document.getElementById('q').value.toLowerCase(),b=document.getElementById('fBrand').value,c=document.getElementById('fCat').value,s=document.getElementById('fSize').value;
+  const list=S.products.filter(p=>(!q||(p.name+' '+p.brand+' '+p.cat+' '+(p.desc||'')).toLowerCase().includes(q))&&(!b||p.brand===b)&&(!c||p.cat===c)&&(!s||(p.sizes||'').split(',').map(x=>x.trim()).includes(s)));
+  document.getElementById('searchGrid').innerHTML=list.length?list.map(card).join(''):'<p class="tag">Nenhum resultado. Tente outro termo.</p>';
+  reveal();
+}
+
+// ===== LOGIN / REGISTRO =====
+function isAdmin(){return S.user&&S.admins.includes(S.user.email.toLowerCase())}
+function openAuth(mode){
+  const reg=mode==='register';
+  openModal(`<h2>${reg?'Registrar':'Entrar'}</h2>
+  ${reg?'<input id="aName" placeholder="Nome da conta" style="margin:8px 0">':''}
+  <input id="aEmail" type="email" placeholder="E-mail" style="margin:8px 0">
+  <input id="aPass" type="password" placeholder="Senha" style="margin:8px 0">
+  <div class="msg" id="aMsg"></div>
+  <button class="btn" style="width:100%" onclick="${reg?'doRegister()':'doLogin()'}">${reg?'Criar conta':'Entrar'}</button>
+  <p class="tag" style="margin-top:10px">${reg?'Já tem conta? <a href="#" onclick="openAuth(\'login\');return false">Entrar</a>':'Não tem conta? <a href="#" onclick="openAuth(\'register\');return false">Registrar</a>'}</p>`);
+}
+function doRegister(){
+  const name=aName.value.trim(),email=aEmail.value.trim().toLowerCase(),pass=aPass.value;
+  if(!name||!email||!pass){aMsg.textContent='Preencha todos os campos.';return}
+  if(S.accounts.find(a=>a.email===email)){aMsg.textContent='Essa conta já está criada! Tente entrar.';return}
+  if(pass.length<6){aMsg.textContent='A senha precisa ter pelo menos 6 caracteres.';return}
+  S.accounts.push({name,email,pass,created:new Date().toLocaleDateString('pt-BR'),last:'agora'});
+  if(email===ADMIN_MAIN&&!S.admins.includes(email))S.admins.push(email);
+  login(email);
+}
+function doLogin(){
+  const email=aEmail.value.trim().toLowerCase(),pass=aPass.value;
+  const a=S.accounts.find(x=>x.email===email);
+  if(!a||a.pass!==pass){aMsg.textContent='E-mail ou senha incorretos.';return}
+  login(email);
+}
+function login(email){
+  S.user=S.accounts.find(a=>a.email===email);
+  S.user.last='agora';
+  // quem foi adicionado como admin por e-mail já recebe as permissões ao entrar
+  if(S.user.email===ADMIN_MAIN&&!S.admins.includes(ADMIN_MAIN))S.admins.push(ADMIN_MAIN);
+  closeModal();
+  document.getElementById('authBox').innerHTML=`<span class="tag">Olá, ${S.user.name}</span><button class="btn alt" onclick="showProfile()">Perfil</button><button class="btn" onclick="logout()">Sair</button>`;
+  document.getElementById('navPanel').style.display=isAdmin()?'inline-block':'none';
+}
+function logout(){S.user=null;document.getElementById('navPanel').style.display='none';document.getElementById('authBox').innerHTML='<button class="btn alt" onclick="openAuth(\'login\')">Entrar</button> <button class="btn" onclick="openAuth(\'register\')">Registrar</button>';go('home')}
+function showProfile(){openModal(`<h2>Meu perfil</h2><p style="margin:10px 0"><b>Nome:</b> ${S.user.name}</p><p><b>E-mail:</b> ${S.user.email}</p><p><b>Cadastro:</b> ${S.user.created}</p><button class="btn alt" style="margin-top:14px" onclick="closeModal()">Fechar</button>`)}
+
+// ===== PAINEL =====
+function adminTab(t,btn){
+  if(!isAdmin())return;
+  document.querySelectorAll('.side button').forEach(b=>b.classList.remove('on'));
+  if(btn)btn.classList.add('on');else document.querySelector('.side button').classList.add('on');
+  const B=document.getElementById('adminBody');
+  if(t==='dash'){
+    B.innerHTML=`<h2>Dashboard</h2><div class="stats">
+      <div class="stat"><b>${S.accounts.length}</b>Contas</div>
+      <div class="stat"><b>${S.user?1:0}</b>Online</div>
+      <div class="stat"><b>${S.products.length}</b>Produtos</div>
+      <div class="stat"><b>${S.brands.length}</b>Marcas</div>
+      <div class="stat"><b>${S.admins.length}</b>Admins</div>
+      <div class="stat"><b>${S.notices.length}</b>Avisos</div></div>`;
+  }
+  if(t==='prod'){
+    B.innerHTML=`<h2>Produtos</h2>
+    <input id="pSearch" placeholder="Pesquisar produto" oninput="listProd()" style="margin:10px 0">
+    <div id="pList"></div>
+    <h3 style="margin-top:20px">Adicionar produto</h3>
+    <div class="row"><input id="pName" placeholder="Nome do produto"><input id="pPrice" placeholder="Preço (ex: R$ 129,90)"></div>
+    <textarea id="pDesc" rows="2" placeholder="Descrição" style="margin:6px 0"></textarea>
+    <div class="row">${selectHTML('pBrand',S.brands)}${selectHTML('pCat',S.cats)}</div>
+    <div class="row"><input id="pSizes" placeholder="Tamanhos (ex: P, M, G)"><input id="pWa" placeholder="WhatsApp (ex: 5549984392613)"></div>
+    <textarea id="pMsg" rows="2" placeholder="Mensagem para o WhatsApp" style="margin:6px 0"></textarea>
+    <label class="tag">Foto do produto (opcional)</label><input type="file" accept="image/*" id="pFile" onchange="readFile('pFile','pImgData')" style="margin:6px 0">
+    <input id="pImgUrl" placeholder="Ou cole o link da foto" style="margin:6px 0">
+    <img id="pPrev" style="display:none;max-width:180px;border-radius:12px;margin:6px 0">
+    <button class="btn" onclick="addProduct()">Publicar produto</button><div class="msg" id="pMsgErr"></div>`;
+    listProd();
+  }
+  if(t==='admins'){
+    B.innerHTML=`<h2>Administradores</h2>
+    <p class="tag">Administrador principal: <b>${ADMIN_MAIN}</b> (não pode ser removido)</p>
+    <div class="row"><input id="newAdmin" placeholder="E-mail do novo administrador"><button class="btn" onclick="addAdmin()">Adicionar</button></div><div class="msg" id="admMsg"></div>
+    <table><tr><th>E-mail</th><th></th></tr>${S.admins.map(a=>`<tr><td>${a}${a===ADMIN_MAIN?' <b>(principal)</b>':''}</td><td>${a===ADMIN_MAIN?'':`<button class="btn alt" onclick="removeAdmin('${a}')">Remover</button>`}</td></tr>`).join('')}</table>
+    <p class="tag" style="margin-top:10px">Quem tiver o e-mail na lista recebe o painel ao criar conta ou entrar.</p>`;
+  }
+  if(t==='accounts'){
+    B.innerHTML=`<h2>Contas</h2><table><tr><th>Nome</th><th>E-mail</th><th>Cadastro</th><th>Último acesso</th><th>Status</th><th></th></tr>${S.accounts.map((a,i)=>`<tr><td>${a.name}</td><td>${a.email}</td><td>${a.created}</td><td>${a.last}</td><td>${a.email===ADMIN_MAIN?'Admin principal':S.admins.includes(a.email)?'Admin':'Ativa'}</td><td>${a.email===ADMIN_MAIN?'':`<button class="btn alt" onclick="delAccount(${i})">Excluir</button>`}</td></tr>`).join('')}</table>`;
+  }
+  if(t==='brands'){
+    B.innerHTML=`<h2>Marcas e categorias</h2>
+    <div class="row"><input id="newBrand" placeholder="Nova marca"><button class="btn" onclick="addItem('brands','newBrand')">Criar marca</button></div>
+    <table>${S.brands.map((b,i)=>`<tr><td>${b}</td><td><button class="btn alt" onclick="editItem('brands',${i})">Editar</button> <button class="btn alt" onclick="delItem('brands',${i})">Excluir</button></td></tr>`).join('')}</table>
+    <div class="row" style="margin-top:16px"><input id="newCat" placeholder="Nova categoria"><button class="btn" onclick="addItem('cats','newCat')">Criar categoria</button></div>
+    <table>${S.cats.map((c,i)=>`<tr><td>${c}</td><td><button class="btn alt" onclick="editItem('cats',${i})">Editar</button> <button class="btn alt" onclick="delItem('cats',${i})">Excluir</button></td></tr>`).join('')}</table>`;
+  }
+  if(t==='notices'){
+    B.innerHTML=`<h2>Avisos</h2>
+    <div class="row"><input id="nTitle" placeholder="Título"><input id="nCat" placeholder="Categoria (ex: Promoção)"></div>
+    <textarea id="nDesc" rows="2" placeholder="Descrição" style="margin:6px 0"></textarea>
+    <input id="nImg" placeholder="Link da imagem (opcional)" style="margin:6px 0">
+    <button class="btn" onclick="addNotice()">Publicar aviso</button>
+    <table style="margin-top:16px">${S.notices.map((n,i)=>`<tr><td>${n.title}</td><td><button class="btn alt" onclick="delItem('notices',${i})">Excluir</button></td></tr>`).join('')}</table>`;
+  }
+  if(t==='menu'){
+    B.innerHTML=`<h2>Fotos do menu</h2>
+    <p class="tag">Essas fotos aparecem no topo do site. Envie pelo computador ou cole o link.</p>
+    <p class="tag"><b>Fotos da página inicial (até 5 espaços)</b></p>
+    <input type="file" accept="image/*" multiple id="hFile" onchange="addHomeFiles(this)" style="margin:6px 0">
+    <button class="btn alt" onclick="S.homePhotos=[];renderAll();adminTab('menu')">Limpar fotos da página inicial</button>
+    <input type="file" accept="image/*" multiple id="mFile" onchange="addMenuFiles(this)" style="margin:10px 0">
+    <div class="row"><input id="mUrl" placeholder="Link da foto"><button class="btn" onclick="addMenuUrl()">Adicionar</button></div>
+    <div class="row">${S.menuImgs.map((s,i)=>`<div style="position:relative"><img src="${s}" style="width:90px;height:90px;object-fit:cover;border-radius:12px"><button class="btn alt" style="position:absolute;top:2px;right:2px;padding:2px 7px" onclick="S.menuImgs.splice(${i},1);adminTab('menu');renderAll()">x</button></div>`).join('')}</div>
+    <button class="btn alt" style="margin-top:10px" onclick="S.menuImgs=[];adminTab('menu');renderAll()">Limpar todas</button>`;
+  }
+  if(t==='settings'){
+    const s=S.settings;
+    B.innerHTML=`<h2>Sobre a loja</h2>
+    <div class="row"><input id="sStore" value="${s.store}" placeholder="Nome da loja"><input id="sWa" value="${s.wa}" placeholder="WhatsApp da loja"></div>
+    <div class="row"><input id="sInsta" value="${s.insta}" placeholder="Link Instagram"><input id="sAddr" value="${s.addr}" placeholder="Endereço"></div>
+    
+    
+    <input id="sMusic" value="${S.music}" placeholder="Link direto do arquivo .mp3 (música de fundo)" style="margin:6px 0">
+    <button class="btn" onclick="saveSettings()">Salvar</button>
+    <button class="btn alt" onclick="resetSettings()">Restaurar padrão</button>
+    <p class="msg" id="sMsg"></p>`;
+  }
+}
+function selectHTML(id,arr){return `<select id="${id}">${arr.map(x=>`<option>${x}</option>`).join('')}</select>`}
+function listProd(){
+  const q=(document.getElementById('pSearch')?.value||'').toLowerCase();
+  const L=S.products.filter(p=>p.name.toLowerCase().includes(q));
+  document.getElementById('pList').innerHTML=L.length?`<table><tr><th>Produto</th><th>Marca</th><th>Categoria</th><th></th></tr>${L.map(p=>`<tr><td>${p.name}</td><td>${p.brand}</td><td>${p.cat}</td><td><button class="btn alt" onclick="delProduct(${p.id})">Excluir</button></td></tr>`).join('')}</table>`:'<p class="tag">Nenhum produto cadastrado.</p>';
+}
+function readFile(inputId,store){
+  const f=document.getElementById(inputId).files[0];if(!f)return;
+  const r=new FileReader();r.onload=()=>{pImgData=r.result;const pv=document.getElementById('pPrev');if(pv){pv.src=r.result;pv.style.display='block'}};r.readAsDataURL(f);
+}
+let pImgData='';
+function addProduct(){
+  const name=pName.value.trim(),price=pPrice.value.trim();
+  if(!name){pMsgErr.textContent='Informe o nome do produto.';return}
+  S.products.push({id:Date.now(),name,price,desc:pDesc.value.trim(),brand:pBrand.value,cat:pCat.value,sizes:pSizes.value,wa:pWa.value.trim(),msg:pMsg.value.trim(),img:pImgData||pImgUrl.value.trim()});
+  pImgData='';renderAll();adminTab('prod');
+}
+function delProduct(id){S.products=S.products.filter(p=>p.id!==id);renderAll();adminTab('prod')}
+function addAdmin(){
+  const e=newAdmin.value.trim().toLowerCase();
+  if(!e.includes('@')){admMsg.textContent='Digite um e-mail válido.';return}
+  if(!S.admins.includes(e))S.admins.push(e);
+  admMsg.textContent='Administrador adicionado: '+e;adminTab('admins');
+}
+function removeAdmin(e){if(e===ADMIN_MAIN)return;S.admins=S.admins.filter(a=>a!==e);adminTab('admins')}
+function delAccount(i){const a=S.accounts[i];if(a.email===ADMIN_MAIN)return;S.accounts.splice(i,1);S.admins=S.admins.filter(x=>x!==a.email);adminTab('accounts')}
+function addItem(list,inputId){
+  const v=document.getElementById(inputId).value.trim();if(!v)return;
+  S[list].push(v);renderAll();adminTab('brands');
+}
+function editItem(list,i){const v=prompt('Novo nome:',S[list][i]);if(v){S[list][i]=v;renderAll();adminTab('brands')}}
+function delItem(list,i){S[list].splice(i,1);renderAll();adminTab(list==='notices'?'notices':'brands')}
+function addNotice(){
+  if(!nTitle.value.trim()){return}
+  S.notices.unshift({title:nTitle.value.trim(),desc:nDesc.value.trim(),cat:nCat.value.trim()||'Aviso',date:new Date().toLocaleDateString('pt-BR'),img:nImg.value.trim()});
+  renderAll();adminTab('notices');
+}
+function addMenuFiles(input){
+  [...input.files].forEach(f=>{const r=new FileReader();r.onload=()=>{S.menuImgs.push(r.result);renderAll();adminTab('menu')};r.readAsDataURL(f)});
+}
+function addHomeFiles(input){
+  [...input.files].slice(0,5).forEach(f=>{const r=new FileReader();r.onload=()=>{if(S.homePhotos.length<5)S.homePhotos.push(r.result);renderAll()};r.readAsDataURL(f)});
+}
+function addMenuUrl(){const u=mUrl.value.trim();if(u){S.menuImgs.push(u);renderAll();adminTab('menu')}}
+function saveSettings(){
+  S.settings={...S.settings,store:sStore.value,wa:sWa.value.replace(/\D/g,''),insta:sInsta.value,addr:sAddr.value};
+  S.music=sMusic.value.trim();applyMusic();renderAll();sMsg.textContent='Configurações salvas.';
+}
+function resetSettings(){S.settings={wa:"5548984392613",store:"Espaço by Kaka",insta:"https://www.instagram.com/espacobykaka/",addr:"",theme:"#b5476e",ads:""};renderAll();adminTab('settings')}
+
+let aud=null;
+function applyMusic(){
+  if(!S.music){if(aud)aud.pause();document.getElementById('musicBtn')?.remove();return}
+  if(!aud){aud=new Audio();aud.loop=true;aud.volume=0.12}
+  if(aud.src!==S.music)aud.src=S.music;
+  let b=document.getElementById('musicBtn');
+  if(!b){b=document.createElement('button');b.id='musicBtn';b.className='btn alt';b.style.cssText='position:fixed;right:16px;bottom:16px;z-index:60;font-size:13px';b.onclick=()=>{if(aud.paused){aud.play();b.textContent='Pausar música'}else{aud.pause();b.textContent='Tocar música'}};document.body.appendChild(b)}
+  b.textContent='Tocar música';
+  aud.play().then(()=>{b.textContent='Pausar música'}).catch(()=>{});
+}
+// ===== MODAL =====
+function openModal(html){modalBox.innerHTML=html;modal.classList.add('on')}
+function closeModal(){modal.classList.remove('on')}
+
+// ===== INÍCIO =====
+window.addEventListener('load',()=>{setTimeout(()=>{loader.style.opacity=0;setTimeout(()=>loader.remove(),600)},500);applyMusic()});
+renderAll();
+</script>
+
+
+</body></html>
